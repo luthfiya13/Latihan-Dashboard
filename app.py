@@ -13,10 +13,10 @@ st.caption("Sales Performance Analysis | Januari-Juni 2026")
 file = Path(_file_).parent / "13. Data Penjualan (Latihan).xlsx"
 @st.cache_data
 def load_data():
-waktu = pd.read_excel(file, sheet_name="Dimensi Waktu")
-produk = pd. read_excel(file, sheet_name="Dimensi Produk")
-cabang = pd. read_excel(file, sheet_name="Dimensi Cabang")
-fakta = pd. read_excel(file, sheet_name="Fakta Penjualan")
+  waktu = pd.read_excel(file, sheet_name="Dimensi Waktu")
+  produk = pd. read_excel(file, sheet_name="Dimensi Produk")
+  cabang = pd. read_excel(file, sheet_name="Dimensi Cabang")
+  fakta = pd. read_excel(file, sheet_name="Fakta Penjualan")
 
 #Menggabungkan Tabel
 data = fakta.merge(waktu, on="ID Waktu", validate="many_to_one")
